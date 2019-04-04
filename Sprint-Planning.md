@@ -8,18 +8,31 @@ Michael Cronin - Product Owner, Developer
 
 # **Sprint Backlog**
 
-As the product owner, I Michael Cronin want:
+As the product owners, we want:
 
-User Story #1: A game that has audio(sound effects and music) so that the user becomes more engaged in the game.
+User Story #1: A personalized profile page with the user's name, profile picture and email.
 
-User Story #2: A game that allows the user to shoot projectiles at enemies so that the user has a way to eliminate potential threats and win the game.
+User Story #2: The company/product's logo to be visible on the page.
 
-User Story #3: A game that has collision detection, so that users can get very competitive with each other(detecting collisions with other objects that add to their score).
+User Story #3: An easy-to-understand login and logout page.
 
-User Story #4: A game that has a score function, so that users can have something to work towards and get engaged with a competitive nature.
+User Story #4: A settings feature where the user can alter their information (profile picture, username, password).
 
-User Story #5: A game that has randomly spawning enemies, so that users can adapt to different circumstances and the game does not stay the same.
+User Story #5: The ability for a user to edit and delete their past tweets.
 
+User Story #6: Integration with other more prevalent social media platforms.
+
+User Story #7: The Network to be mobile friendly and working on various devices (computer and mobile).
+
+User Story #8: More than just Google authentication (Github, phone, email...) for signing up.
+
+User Story #9: To add javascript for buttons and make enhance them in general.
+
+User Story #10: Ability to post all sorts of content (pictures, videos, messages).
+
+User Story #11: Heavy implementation of CSS to make more aesthetically pleasing.
+
+User Story #12: A uniform color scheme.
 
 # **Burndown Chart**
 ![ama projected burndown chart](https://user-images.githubusercontent.com/43788599/52063609-f4ff0880-2540-11e9-89d7-3f7d9f160d57.png)
