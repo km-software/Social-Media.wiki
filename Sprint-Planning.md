@@ -8,7 +8,7 @@ Michael Cronin - Product Owner, Developer
 
 # **Sprint Backlog**
 
-As the product owners, we want:
+As the product owners and potential investors, we want:
 
 User Story #1: A personalized profile page with the user's name, profile picture and email.
 
@@ -33,6 +33,8 @@ User Story #10: Ability to post all sorts of content (pictures, videos, messages
 User Story #11: Heavy implementation of CSS to make more aesthetically pleasing.
 
 User Story #12: A uniform color scheme.
+
+So that the use
 
 # **Burndown Chart**
 ![ama projected burndown chart](https://user-images.githubusercontent.com/43788599/52063609-f4ff0880-2540-11e9-89d7-3f7d9f160d57.png)
