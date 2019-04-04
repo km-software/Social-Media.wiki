@@ -1,8 +1,6 @@
 # **Our Roles**
 
-Alen Niu - Senior Coder, Development Team
 
-Alex Bastin - Scrum Master, Development Team, Designer
 
 Michael Cronin - Product Owner, Development Team, Coder
 
@@ -22,5 +20,5 @@ User Story #4: A game that has a score function, so that users can have somethin
 User Story #5: A game that has randomly spawning enemies, so that users can adapt to different circumstances and the game does not stay the same.
 
 
-# **Sprint Backlog**
+# **Burndown Chart**
 ![ama projected burndown chart](https://user-images.githubusercontent.com/43788599/52063609-f4ff0880-2540-11e9-89d7-3f7d9f160d57.png)
