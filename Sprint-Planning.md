@@ -1,8 +1,8 @@
 # **Our Roles**
 
 
-
-Michael Cronin - Product Owner, Development Team, Coder
+Krishna Bambawale - Product Owner, Developer
+Michael Cronin - Product Owner, Developer
 
 
 # **Sprint Backlog**
