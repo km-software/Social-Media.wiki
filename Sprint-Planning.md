@@ -35,4 +35,4 @@ User Story #11: Heavy implementation of CSS to make more aesthetically pleasing.
 User Story #12: A uniform color scheme.
 
 # **Burndown Chart**
-![KM Software projected burndown chart]![image](https://user-images.githubusercontent.com/43788606/55744725-93a55b00-5a03-11e9-91ad-9764bd5bacae.png)
+[image](https://user-images.githubusercontent.com/43788606/55744725-93a55b00-5a03-11e9-91ad-9764bd5bacae.png)
