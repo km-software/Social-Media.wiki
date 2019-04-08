@@ -37,3 +37,7 @@ User Story #12: A uniform color scheme, so that there is an understanding of pur
 # **Burndown Chart**
 ![image](https://user-images.githubusercontent.com/43788606/55744725-93a55b00-5a03-11e9-91ad-9764bd5bacae.png)
 
+
+![image](https://user-images.githubusercontent.com/43788606/55746418-999d3b00-5a07-11e9-9ba2-59002a819d66.png)
+
+
