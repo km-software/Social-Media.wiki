@@ -7,7 +7,7 @@ We aim to complete two core User Stories by next class.
 
 1. User Story #7: The Network to be mobile friendly and working on various devices (computer and mobile), so that the user is not restricted to utilizing it on only one of their devices.
 
-2. User Story #10: Ability to post all sorts of content (pictures, videos, messages), so that the user is not confined to one specific type of post. To further enhance this user story, we aim to add a word restriction to messages posted.
+2. User Story #10: Ability to post all sorts of content (pictures, messages), so that the user is not confined to one specific type of post. To further enhance this user story, we aim to add a word restriction to messages posted.
 
 **Blocking Issues**
 
