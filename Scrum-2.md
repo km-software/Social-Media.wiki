@@ -11,6 +11,6 @@ We aim to complete another two main User Stories by next class.
 
 **Blocking Issues**
 
-Currently, Michael and Krishna have no concerning blocking issues. They are utilizing web resources such as W3 Schools, as well as Mr. Hoel and his code to assist in the development and implementation of various user stories. Knowing that they are pressed for time, with both being busy on the weekend, Michael and Krishna are working hard during the Scrum meetings, to alleviate any stress.
+Currently, Michael and Krishna have no concerning blocking issues. They are utilizing web resources such as W3 Schools, as well as Mr. Hoel and his code, to assist in the development and implementation of various user stories. Knowing that they are pressed for time, with both being busy on the weekend, Michael and Krishna are working hard during the Scrum meetings, to alleviate any stress.
 
 ![image](https://user-images.githubusercontent.com/43788606/55746362-84281100-5a07-11e9-8b15-9d19a36e1ab4.png)
