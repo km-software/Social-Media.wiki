@@ -5,12 +5,12 @@
 **Objectives:**
 We aim to complete another two main User Stories by next class.
 
-1. User Story #7: The Network to be mobile friendly and working on various devices (computer and mobile), so that the user is not restricted to utilizing it on only one of their devices.
+1. User Story #1: A personalized profile page with the user's name, profile picture and email, so that the user experience is customizable. 
 
 2. User Story #8: More than just Google authentication (Github, phone, email...) for signing up, so that those who do not have a google account are also to sign up.
 
 **Blocking Issues**
 
-Both Michael and Krishna are involved in various extracurriculars, and as a result currently have an extremely hectic schedule. Regardless, they are working around one another, and their other commitments, in order to prioritize and complete listed objectives.
+Currently, Michael and Krishna have no concerning blocking issues. They are utilizing web resources such as W3 Schools, as well as Mr. Hoel and his code to assist in the development and implementation of various user stories. Knowing that they are pressed for time, with both being busy on the weekend, Michael and Krishna are working hard during the Scrum meetings, to alleviate any stress.
 
 ![image](https://user-images.githubusercontent.com/43788606/55746362-84281100-5a07-11e9-8b15-9d19a36e1ab4.png)
