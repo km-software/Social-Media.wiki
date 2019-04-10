@@ -32,7 +32,7 @@ User Story #10: Ability to post all sorts of content (pictures, messages), so th
 
 User Story #11: Heavy implementation of CSS to make more aesthetically pleasing, so that the user experience is greatly enhanced and resonates with all users.
 
-User Story #12: A uniform color scheme, so that there is an understanding of pure authenticity and consistantcy.
+User Story #12: A uniform color scheme, so that there is an understanding of pure authenticity and consistency.
 
 # **Burndown Chart**
 ![image](https://user-images.githubusercontent.com/43788606/55744725-93a55b00-5a03-11e9-91ad-9764bd5bacae.png)
