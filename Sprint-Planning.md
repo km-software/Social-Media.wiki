@@ -28,7 +28,7 @@ User Story #8: More than just Google authentication (Github, phone, email...) fo
 
 User Story #9: To add javascript for buttons and enhance them in general, so that the user interaction is more friendly and appealing.
 
-User Story #10: Ability to post all sorts of content (pictures, videos, messages), so that the user is not confined to one specific type of post. 
+User Story #10: Ability to post all sorts of content (pictures, messages), so that the user is not confined to one specific type of post. 
 
 User Story #11: Heavy implementation of CSS to make more aesthetically pleasing, so that the user experience is greatly enhanced and resonates with all users.
 
