@@ -16,4 +16,4 @@ We aim to complete another two main User Stories by next class.
 
 The cohesive team of Krishna and Michael have no new blocking issues. Currently, a pressing issue is the use of time as Michael is away on an international trip and Krishna has several prior obligations and tasks to complete. They fear that they are working too much on the user stories regarding HTML and Javascript and not spending necessary time on CSS. They will now begin to focus on this core aspect of the three "amigos."
 
-![IMG_1198](https://user-images.githubusercontent.com/43788606/56061277-fb76e100-5d36-11e9-892b-1efa6b347d03.jpg)
+![IMG_1198](https://user-images.githubusercontent.com/43788606/56061313-1184a180-5d37-11e9-9ad7-137f5024058a.jpg)
