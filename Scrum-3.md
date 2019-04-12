@@ -8,12 +8,12 @@ In Scrum 2, the KM Software Team tasked themselves to complete two new user stor
 **Objectives:**
 We aim to complete another two main User Stories by next class.
 
-1. User Story #1: A personalized profile page with the user's name, profile picture and email, so that the user experience is customizable. 
+1. User Story #2: The company/product's logo to be visible on the page, so that the platform is branded.
 
-2. User Story #8: More than just Google authentication (Github, phone, email...) for signing up, so that those who do not have a google account are also to sign up.
+2. User Story #6: Integration with other more prevalent social media platforms, so that the application is more widely utilized and recognized.
 
 **Blocking Issues**
 
-Currently, Michael and Krishna have no concerning blocking issues. They are utilizing web resources such as W3 Schools, as well as Mr. Hoel and his code, to assist in the development and implementation of various user stories. Knowing that they are pressed for time, with both being busy on the weekend, Michael and Krishna are working hard during the Scrum meetings, to alleviate any stress.
+The cohesive team of Krishna and Michael have no new blocking issues. Currently, a pressing issue is the use of time as Michael is away on an international trip and Krishna has several prior obligations and tasks to complete. They fear that they are working too much on the user stories regarding HTML and Javascript and not spending necessary time on CSS. They will now begin to focus on this core aspect of the three "amigos."
 
 ![IMG_1194](https://user-images.githubusercontent.com/43788606/55888131-d8a0cd00-5b7c-11e9-830c-33961d7e098c.jpg)
