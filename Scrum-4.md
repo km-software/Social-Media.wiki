@@ -14,6 +14,6 @@ We aim to complete another two main User Stories by next class.
 
 **Blocking Issues**
 
-The cohesive team of Krishna and Michael have no new blocking issues. Currently, a pressing issue is the use of time as Michael is away on an international trip and Krishna has several prior obligations and tasks to complete. They fear that they are working too much on the user stories regarding HTML and Javascript and not spending necessary time on CSS. They will now begin to focus on this core aspect of the three "amigos."
+There are two distinct blocking issues faced by the KM Software Team. The first is their busy schedules which hinder their capability of working in one long sitting to execute user stories. Typically, both Krishna and Michael are unable to work on the User Stories all together on one of the two days between new scrums. However, they effectively utilize available time on the second day, ultimately staying on track. Next, they are having trouble with some implementation of CSS because they are more focused on Javascript. Moving forward, they will work hard to overcome these aforementioned issues.
 
 ![IMG_1198](https://user-images.githubusercontent.com/43788606/56061313-1184a180-5d37-11e9-9ad7-137f5024058a.jpg)
