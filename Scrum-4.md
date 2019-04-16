@@ -8,9 +8,9 @@ In Scrum 3, the KM Software Team tasked themselves to complete two new user stor
 **Objectives:**
 We aim to complete another two main User Stories by next class.
 
-1. User Story #2: The company/product's logo to be visible on the page, so that the platform is branded.
+1. User Story #9: To add javascript for buttons and enhance them in general, so that the user interaction is more friendly and appealing.
 
-2. User Story #6: Integration with other more prevalent social media platforms, so that the application is more widely utilized and recognized.
+2. User Story #11: Heavy implementation of CSS to make more aesthetically pleasing, so that the user experience is greatly enhanced and resonates with all users.
 
 **Blocking Issues**
 
