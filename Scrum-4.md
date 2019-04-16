@@ -16,4 +16,4 @@ We aim to complete another two main User Stories by next class.
 
 There are two distinct blocking issues faced by the KM Software Team. The first is their busy schedules which hinder their capability of working in one long sitting to execute user stories. Typically, both Krishna and Michael are unable to work on the User Stories all together on one of the two days between new scrums. However, they effectively utilize available time on the second day, ultimately staying on track. Next, they are having trouble with some implementation of CSS because they are more focused on Javascript. Moving forward, they will work hard to overcome these aforementioned issues.
 
-![IMG_1198](https://user-images.githubusercontent.com/43788606/56061313-1184a180-5d37-11e9-9ad7-137f5024058a.jpg)
+![IMG_1219](https://user-images.githubusercontent.com/43788606/56222747-8e1ac700-603a-11e9-9f14-c34c8de74bc5.jpg)
