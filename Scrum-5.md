@@ -8,12 +8,12 @@ In Scrum 4, the KM Software Team strived complete two new user stories: Add java
 **Objectives:**
 We aim to complete another two main User Stories by next class.
 
-1. User Story #4: A settings feature where the user can alter their information (profile picture, username, password), so that the user has the freedom to change their public profile.
+1. User Story #3: An easy-to-understand login and logout page, so that the user can access the platform at ease.
 
-2. User Story #11: Heavy implementation of CSS to make more aesthetically pleasing, so that the user experience is greatly enhanced and resonates with all users.
+2. User Story #4: A settings feature where the user can alter their information (profile picture, username, password), so that the user has the freedom to change their public profile.
 
 **Blocking Issues**
 
-There are two distinct blocking issues faced by the KM Software Team. The first is their busy schedules which hinder their capability of working in one long sitting to execute user stories. Typically, both Krishna and Michael are unable to work on the User Stories all together on one of the two days between new scrums. However, they effectively utilize available time on the second day, ultimately staying on track. Next, they are having trouble with some implementation of CSS because they are more focused on Javascript. Moving forward, they will work hard to overcome these aforementioned issues.
+Asides from the recurring blocking issue, lack of time, there is one explicit blocking issue. In the past two scrums 4 user stories were to be completed, however some of them such as User Story #11: add CSS everywhere, are rather general and therefore have not been entirely completed. Over time as the team works towards the end of their first Sprint, these will be completed to a high quality. Otherwise, there are no concerning issues for the collaborative team in Krishna and Michael.
 
 ![IMG_1219](https://user-images.githubusercontent.com/43788606/56222900-cae6be00-603a-11e9-9b52-a452bf4828bd.jpg)
