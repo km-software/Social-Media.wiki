@@ -8,7 +8,7 @@ In Scrum 4, the KM Software Team strived complete two new user stories: Add java
 **Objectives:**
 We aim to complete another two main User Stories by next class.
 
-1. User Story #9: To add javascript for buttons and enhance them in general, so that the user interaction is more friendly and appealing.
+1. User Story #4: A settings feature where the user can alter their information (profile picture, username, password), so that the user has the freedom to change their public profile.
 
 2. User Story #11: Heavy implementation of CSS to make more aesthetically pleasing, so that the user experience is greatly enhanced and resonates with all users.
 
