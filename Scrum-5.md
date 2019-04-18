@@ -18,4 +18,4 @@ In addition, we need to finish adding a ton of CSS, change the image for the log
 
 Asides from the recurring blocking issue, lack of time, there is one explicit blocking issue. In the past two scrums 4 user stories were to be completed, however some of them such as User Story #11: add CSS everywhere, are rather general and therefore have not been entirely completed. Over time as the team works towards the end of their first Sprint, these will be completed to a high quality. Otherwise, there are no concerning issues for the collaborative team in Krishna and Michael.
 
-![IMG_1219](https://user-images.githubusercontent.com/43788606/56222900-cae6be00-603a-11e9-9b52-a452bf4828bd.jpg)
+![IMG_1239](https://user-images.githubusercontent.com/43788606/56381299-78480600-61e2-11e9-8646-0502dbd999d5.jpg)
