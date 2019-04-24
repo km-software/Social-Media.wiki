@@ -3,16 +3,16 @@
 **Sprint 1 Scrum 6:**
 
 **Reflection:**
-In Scrum 5, the pioneers of KM Software polished off two unique user stories: implement a landing page for users to login in, as well as a log out feature, and allow for users to alter their information through a settings feature. Upon reflection, this scrum was not the most successful. Very quickly, the second of these user stories was completed and enhances the social media, however there was really no attempt at the first user story.
+In Scrum 5, the pioneers of KM Software polished off two unique user stories: implement a landing page for users to login in, as well as a log out feature, and allow for users to alter their information through a settings feature. Upon reflection, this scrum was not the most successful. Very quickly, the second of these user stories was completed and enhances the social media, however there was really no attempt at the first user story. However, we did add a nav/menu bar and a logo.
 
 **Objectives:**
-We aim to complete another two main User Stories by next class.
+We aim to attempt completing the remaining user stories by next class.
 
 1. User Story #3: An easy-to-understand login and logout page, so that the user can access the platform at ease.
 
 2. 
 
-In addition, we need to finish adding a ton of CSS, change the image for the logo on the page, and add a nav bar.
+In addition, we need to finish adding a ton of CSS.
 
 **Blocking Issues**
 
