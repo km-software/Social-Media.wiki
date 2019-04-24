@@ -1,16 +1,16 @@
 **Welcome to the KM Software wiki!**
 
-**Sprint 1 Scrum 5:**
+**Sprint 1 Scrum 6:**
 
 **Reflection:**
-In Scrum 4, the KM Software Team strived complete two new user stories: Add javascript for buttons and also CSS, to enhance the User Experience, as well as implementing CSS in various other ways to make the Social Media more appealing. When assessing the completion of these goals, there is still some work to do. Javascript was added to buttons and there was increased CSS, however the team feels as if there is still a long way to go. CSS is now the number one priority moving forward.
+In Scrum 5, the pioneers of KM Software polished off two unique user stories: implement a landing page for users to login in, as well as a log out feature, and allow for users to alter their information through a settings feature. Upon reflection, this scrum was not the most successful. Very quickly, the second of these user stories was completed and enhances the social media, however there was really no attempt at the first user story.
 
 **Objectives:**
 We aim to complete another two main User Stories by next class.
 
 1. User Story #3: An easy-to-understand login and logout page, so that the user can access the platform at ease.
 
-2. User Story #4: A settings feature where the user can alter their information (profile picture, username, password), so that the user has the freedom to change their public profile.
+2. 
 
 In addition, we need to finish adding a ton of CSS, change the image for the logo on the page, and add a nav bar.
 
