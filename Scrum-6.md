@@ -20,4 +20,4 @@ In addition, we need to finish adding a ton of CSS.
 
 The most prevalent blocking issue is time. Once again the team faced an obstacle of finding time to cohesively working on code. As a result the first of few user stories were not completed. Moreover, the team is also divvying up remaining time to work on a slick presentation that acts as the Review and Retrospective for this Sprint.
 
-![IMG_1239](https://user-images.githubusercontent.com/43788606/56381371-a9283b00-61e2-11e9-9797-5d7109eba071.jpg)
+![IMG_1271](https://user-images.githubusercontent.com/43788606/56670107-39053380-6680-11e9-9b1c-69a4945e65b2.jpg)
