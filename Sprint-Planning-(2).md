@@ -19,7 +19,7 @@ User Story #3: An Ability to post videos, so that their is an opportunity for th
 
 User Story #4: A clean Login page, so that user is immediately attracted to the platform from the get-go of their experience.
 
-User Story #5: An Ability to edit and delete tweets
+User Story #5: The ability for a user to edit and delete their past tweets, so that the user does not have to worry about what they have posted in the past.
 
 User Story #6: Ability to sign in with github, facebook, etc...
 
