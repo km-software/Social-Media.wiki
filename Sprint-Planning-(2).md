@@ -11,23 +11,39 @@ Michael Cronin - Product Owner, Developer
 
 As the product owners and potential investors, we want:
 
-Followers and Following capability
-Likes and dislikes
-Ability to post videos
-Login page
-Ability to edit and delete tweets
-Ability to sign in with github, facebook, etc...
-Direct messaging?
-Video call?
-Snap map
-Add more css/divs/columns
-Ability to interact with other user’s profile(ie. Ability to click on other people’s profile)
-Translation option?
-Music?
-Change profile pic
-Search users
-Loading symbol
-Improve the timestamp and organize tweets chronologically(ie. 5 minutes ago)
+User Story #1: Followers and Following capability, so that the user can filter their feed to just posts of their interest and accumulate a following.
+
+User Story #2: Likes and dislikes from followers, so that the user has the freedom to express their opinion and the person who posts can further understand exactly what content their following enjoys.
+
+User Story #3: An Ability to post videos, so that their is an opportunity for the user to post more than just regular photos and tweets.
+
+User Story #4: A clean Login page, so that user is immediately attracted to the platform from the get-go of their experience.
+
+User Story #5: An Ability to edit and delete tweets
+
+User Story #6: Ability to sign in with github, facebook, etc...
+
+User Story #7: Direct messaging?
+
+User Story #8: Video call?
+
+User Story #9: Snap map
+
+User Story #10: Add more css/divs/columns
+
+User Story #11: Ability to interact with other user’s profile(ie. Ability to click on other people’s profile)
+
+User Story #12: Translation option?
+
+User Story #13: Music?
+
+User Story #14: Change profile pic
+
+User Story #15: Search users
+
+User Story #16: Loading symbol
+
+User Story #17: Improve the timestamp and organize tweets chronologically(ie. 5 minutes ago)
 
 # **Burndown Chart**
 ![image](https://user-images.githubusercontent.com/43788606/55744725-93a55b00-5a03-11e9-91ad-9764bd5bacae.png)
