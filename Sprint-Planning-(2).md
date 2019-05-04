@@ -46,9 +46,9 @@ User Story #16: A loading symbol in between pages, so that the social media is m
 User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
 
 # **Burndown Chart**
-![image](https://user-images.githubusercontent.com/43788606/55744725-93a55b00-5a03-11e9-91ad-9764bd5bacae.png)
+![Screen Shot 2019-05-04 at 2 04 05 PM](https://user-images.githubusercontent.com/43788606/57183064-87cb7e00-6e75-11e9-8efb-dc799716a34f.png)
 
+![0](https://user-images.githubusercontent.com/43788606/57183068-9023b900-6e75-11e9-9571-8d83045086bd.jpg)
 
-![image](https://user-images.githubusercontent.com/43788606/55746418-999d3b00-5a07-11e9-9ba2-59002a819d66.png)
 
 
