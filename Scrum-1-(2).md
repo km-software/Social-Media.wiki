@@ -3,14 +3,16 @@
 **Sprint 1 Scrum 1:**
 
 **Objectives:**
-We aim to complete two core User Stories by next class.
+We aim to complete three easier User Stories by next scrum.
 
-1. User Story #7: The Network to be mobile friendly and working on various devices (computer and mobile), so that the user is not restricted to utilizing it on only one of their devices.
+1. User Story #15: The option to search for users, so that the usernames are more widely recognized and that individual users have a navigation option.
 
-2. User Story #10: Ability to post all sorts of content (pictures, messages), so that the user is not confined to one specific type of post. To further enhance this user story, we aim to add a word restriction to messages posted.
+2. User Story #16: A loading symbol in between pages, so that the social media is more realistic and seems like it is operation more in real-time.
+
+3. User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
 
 **Blocking Issues**
 
-Both Michael and Krishna are involved in various extracurriculars, and as a result currently have an extremely hectic schedule. Regardless, they are working around one another, and their other commitments, in order to prioritize and complete listed objectives.
+Going into the first scrum of the final sprint, Krishna and Michael have learned to better manage their time and busy schedules. Although they have various commitments and assessments, this project is of utmost priority to them and they are using any time available, inside and outside of class, extremely efficiently. 
 
 ![image](https://user-images.githubusercontent.com/43788606/55746362-84281100-5a07-11e9-8b15-9d19a36e1ab4.png)
