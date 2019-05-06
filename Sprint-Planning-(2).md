@@ -41,7 +41,7 @@ User Story #14: The option to change your profile picture, so that the user has 
 
 User Story #15: The option to search for users, so that the usernames are more widely recognized and that individual users have a navigation option.
 
-User Story #16: A loading symbol in between pages, so that the social media is more realistic and seems like it is operation more in real-time.
+User Story #16: A loading symbol in between pages, so that the social media is more realistic and seems like it is operating more in real-time.
 
 User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
 
