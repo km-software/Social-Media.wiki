@@ -15,4 +15,4 @@ We aim to complete three easier User Stories by next scrum.
 
 Going into the first scrum of the final sprint, Krishna and Michael have learned to better manage their time and busy schedules. Although they have various commitments and assessments, this project is of utmost priority to them and they are using any time available, inside and outside of class, extremely efficiently. 
 
-![image](https://user-images.githubusercontent.com/43788606/55746362-84281100-5a07-11e9-8b15-9d19a36e1ab4.png)
+![IMG_1305](https://user-images.githubusercontent.com/43788606/57226221-82d50e80-6fdc-11e9-8374-de5cfa502b9b.jpg)
