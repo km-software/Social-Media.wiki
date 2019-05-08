@@ -16,6 +16,7 @@ We aim to complete three essential User Stories by next scrum.
 
 3. User Story #18: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
 
+In addition, we hope to finalize User Story #17 by making the tweets chronologically organized.
 
 **Blocking Issues**
 
