@@ -45,8 +45,11 @@ User Story #16: A loading symbol in between pages, so that the social media is m
 
 User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
 
+User Story #18: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
+
 # **Burndown Chart**
-![Screen Shot 2019-05-04 at 2 04 05 PM](https://user-images.githubusercontent.com/43788606/57183064-87cb7e00-6e75-11e9-8efb-dc799716a34f.png)
+![Screen Shot 2019-05-08 at 3 11 56 PM](https://user-images.githubusercontent.com/43788606/57401442-a8f8db00-71a3-11e9-9ad8-7b27ba3e4ea7.png)
+
 
 ![0](https://user-images.githubusercontent.com/43788606/57183068-9023b900-6e75-11e9-9571-8d83045086bd.jpg)
 
