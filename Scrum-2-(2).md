@@ -1,10 +1,10 @@
 **Welcome to the KM Software wiki!**
 
-**Sprint 1 Scrum 1:**
+**Sprint 2 Scrum 1:**
 
 **Reflection:**
 
-Since Scrum 1, the KM Software team worked hard to implement the selected user stories. These were to make the network mobile friendly/compatible on all devices, as well as adding the ability to post all sorts of content. This was completed swiftly and properly, with the only setback being that the the team was unable to allow for video posts (only writing and pictures).
+During Scrum 1, the KM Software team worked hard to implement the three selected user stories. The team's work was efficient and they completed each user story to a high standard. There were only two setbacks in the story completion. While the timestamps were improved drastically, the tweets are still not yet chronologically organized. Moreover, while a search bar was implemented to the main page, users are still not able to interact with others profiles/usernames. 
 
 **Objectives:**
 
