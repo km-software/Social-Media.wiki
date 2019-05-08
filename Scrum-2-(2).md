@@ -2,7 +2,12 @@
 
 **Sprint 1 Scrum 1:**
 
+**Reflection:**
+
+Since Scrum 1, the KM Software team worked hard to implement the selected user stories. These were to make the network mobile friendly/compatible on all devices, as well as adding the ability to post all sorts of content. This was completed swiftly and properly, with the only setback being that the the team was unable to allow for video posts (only writing and pictures).
+
 **Objectives:**
+
 We aim to complete three easier User Stories by next scrum.
 
 1. User Story #15: The option to search for users, so that the usernames are more widely recognized and that individual users have a navigation option.
