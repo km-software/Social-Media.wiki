@@ -21,4 +21,4 @@ We aim to complete three essential User Stories by next scrum.
 
 There are very few blocking issues hindering the KM Software Team from straightforward progress. After understanding how to optimize available time and resources in class, each scrum is now comparable to "smooth sailing." Nevertheless, with a busy schedule and various assessments in other faculties of school, both members are pressed for time outside of class. With a six day span until the end of Scrum 2, the team is confident in completing a minimum of the three user stories outlined above.
 
-![IMG_1305](https://user-images.githubusercontent.com/43788606/57226221-82d50e80-6fdc-11e9-8374-de5cfa502b9b.jpg)
+![IMG_1315](https://user-images.githubusercontent.com/43788606/57402330-16f1d200-71a5-11e9-81d9-8a75138e449d.jpg)
