@@ -8,16 +8,17 @@ During Scrum 1, the KM Software team worked hard to implement the three selected
 
 **Objectives:**
 
-We aim to complete three easier User Stories by next scrum.
+We aim to complete three essential User Stories by next scrum.
 
-1. User Story #18: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
+1. User Story #2: Likes and dislikes from followers, so that the user has the freedom to express their opinion and the person who posts can further understand exactly what content their following enjoys.
 
-2. User Story #2: Likes and dislikes from followers, so that the user has the freedom to express their opinion and the person who posts can further understand exactly what content their following enjoys.
+2. User Story #14: The option to change your profile picture, so that the user has the freedom to display whatever photo they want of themselves at the time, rather than the profile picture of your email.
 
-3. User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
+3. User Story #18: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
+
 
 **Blocking Issues**
 
-Going into the first scrum of the final sprint, Krishna and Michael have learned to better manage their time and busy schedules. Although they have various commitments and assessments, this project is of utmost priority to them and they are using any time available, inside and outside of class, extremely efficiently. 
+There are very few blocking issues hindering the KM Software Team from straightforward progress. After understanding how to optimize available time and resources in class, each scrum is now comparable to "smooth sailing." Nevertheless, with a busy schedule and various assessments in other faculties of school, both members are pressed for time outside of class. With a six day span until the end of Scrum 2, the team is confident in completing a minimum of the three user stories outlined above.
 
 ![IMG_1305](https://user-images.githubusercontent.com/43788606/57226221-82d50e80-6fdc-11e9-8374-de5cfa502b9b.jpg)
