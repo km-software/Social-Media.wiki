@@ -12,7 +12,7 @@ We aim to complete three easier User Stories by next scrum.
 
 1. User Story #18: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
 
-2. User Story #16: A loading symbol in between pages, so that the social media is more realistic and seems like it is operating more in real-time.
+2. User Story #2: Likes and dislikes from followers, so that the user has the freedom to express their opinion and the person who posts can further understand exactly what content their following enjoys.
 
 3. User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
 
