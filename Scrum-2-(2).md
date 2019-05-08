@@ -10,7 +10,7 @@ During Scrum 1, the KM Software team worked hard to implement the three selected
 
 We aim to complete three easier User Stories by next scrum.
 
-1. User Story #15: The option to search for users, so that the usernames are more widely recognized and that individual users have a navigation option.
+1. User Story #18: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
 
 2. User Story #16: A loading symbol in between pages, so that the social media is more realistic and seems like it is operating more in real-time.
 
