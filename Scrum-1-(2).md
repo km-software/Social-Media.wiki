@@ -1,6 +1,6 @@
 **Welcome to the KM Software wiki!**
 
-**Sprint 1 Scrum 1:**
+**Sprint 2 Scrum 1:**
 
 **Objectives:**
 We aim to complete three easier User Stories by next scrum.
