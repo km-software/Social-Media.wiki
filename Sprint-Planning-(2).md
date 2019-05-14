@@ -48,7 +48,7 @@ User Story #17: An improved timestamp and organization of tweets chronologically
 User Story #18: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
 
 # **Burndown Chart**
-![Screen Shot 2019-05-08 at 3 11 56 PM](https://user-images.githubusercontent.com/43788606/57401442-a8f8db00-71a3-11e9-9ad8-7b27ba3e4ea7.png)
+![Screen Shot 2019-05-14 at 1 15 58 PM](https://user-images.githubusercontent.com/43788606/57718058-7b4fde00-764a-11e9-945e-97fe625c6727.png)
 
 
 ![0](https://user-images.githubusercontent.com/43788606/57183068-9023b900-6e75-11e9-9571-8d83045086bd.jpg)
