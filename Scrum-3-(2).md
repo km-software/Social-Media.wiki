@@ -4,7 +4,7 @@
 
 **Reflection:**
 
-During Scrum 1, the KM Software team worked hard to implement the three selected user stories. The team's work was efficient and they completed each user story to a high standard. There were only two setbacks in the story completion. While the timestamps were improved drastically, the tweets are still not yet chronologically organized. Moreover, while a search bar was implemented to the main page, users are still not able to interact with others profiles/usernames. 
+With 6 days given to complete a total of 4 user stories due to various external factors, it is objectively fair to say the KM Software Team was not as efficient as possible with their time. Three of these user stories were brand new, and one was carried over from the previous scrum. During the in-class meeting, the team was quick to finish user story #18, adding a chatbot to the website, and from then on lacked discipline. Similarly to the occurrences of the first sprint, weekend time was not used effectively and only user story #14 was further completed. Nevertheless, the team tried to complete the likes and dislikes feature, though were unsuccessful. Moving forward, the team hopes to rebound strong and complete the two user stories rolled over, as well as three new ones before Scrum 4. 
 
 **Objectives:**
 
