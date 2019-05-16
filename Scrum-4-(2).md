@@ -23,3 +23,5 @@ We aim to complete four essential User Stories by next scrum (3 old ones + 1 new
 **Blocking Issues**
 
 Considering its impact on this scrum especially, once again the most pervasive blocking issue is lack of time for the KM Software Team. The team has discussed this issue in excess and committed to ensuring a prioritization to their service, HIVE, and completing all user stories from now on in a timely manner. With a long weekend ahead, the team looks to rebound and stay ahead of their schedule. Krishna will also begin working on a constantly updated presentation for the R&R.
+
+![IMG_1360](https://user-images.githubusercontent.com/43788606/57857964-2af98d00-77be-11e9-94e5-304e55c1245c.jpg)
