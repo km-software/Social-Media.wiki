@@ -10,15 +10,16 @@ In retrospect and in effort to be as objective as possible, this past Scrum was 
 
 We aim to complete four essential User Stories by next scrum (3 old ones + 1 new one).
 
-1. User Story #2: Likes and dislikes from followers, so that the user has the freedom to express their opinion and the person who posts can further understand exactly what content their following enjoys.
+1. User Story #1: Followers and Following capability, so that the user can filter their feed to just posts of their interest and accumulate a following.
 
-2. User Story #3: An Ability to post videos, so that their is an opportunity for the user to post more than just regular photos and tweets.
+2. User Story #2: Likes and dislikes from followers, so that the user has the freedom to express their opinion and the person who posts can further understand exactly what content their following enjoys.
 
-3. User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
+3. User Story #3: An Ability to post videos, so that their is an opportunity for the user to post more than just regular photos and tweets.
 
-4.
+4. User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
 
 5.
+
 
 **Blocking Issues**
 
