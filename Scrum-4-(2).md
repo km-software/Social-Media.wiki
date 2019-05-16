@@ -18,9 +18,8 @@ We aim to complete four essential User Stories by next scrum (3 old ones + 1 new
 
 4. User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
 
-5.
-
+5. User Story #11: The Ability to interact with other user’s profile (ie. Ability to click on other people’s profile), so that the user interaction is more aligned to the most prevalent social media platforms.
 
 **Blocking Issues**
 
-The KM Software team has no new blocking issues. As prevalent throughout this development process, both Krishna and Michael are pressed for time and therefore have to work in tight time frames in order to complete user stories. For the most part, they have been able to finish their work on time and ahead of schedule. Unfortunately, as of late there have been two scrums (2 & 3) where one out of three user stories were not completed due to lack of time and lack of knowledge of how to implement them. Being progressive minds, Krishna and Michael have discussed this in detail and are working hard to understand how to implement them before actually doing so, ensuring that they attain necessary knowledge. The goal for Scrum 4 is to now complete these, as well as another user story.
+Considering its impact on this scrum especially, once again the most pervasive blocking issue is lack of time for the KM Software Team. The team has discussed this issue in excess and committed to ensuring a prioritization to their service, HIVE, and completing all user stories from now on in a timely manner. With a long weekend ahead, the team looks to rebound and stay ahead of their schedule. Krishna will also begin working on a constantly updated presentation for the R&R.
