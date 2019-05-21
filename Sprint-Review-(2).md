@@ -43,3 +43,5 @@ User Story #16: A loading symbol in between pages, so that the social media is m
 User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
 
 User Story #18: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
+
+After iterating several times and assessing the necessity of specific user stories throughout the Sprint, 3 user stories (6, 12, 13) were omitted as the KM Software Team did not believe they would not truly enhance HIVE.
