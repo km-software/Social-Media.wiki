@@ -4,7 +4,7 @@
 
 **Reflection:**
 
-In retrospect and in effort to be as objective as possible, this past Scrum was the least efficient and most unsuccessful amongst both Sprints. Krishna was faced with a long-lasting commitment in which he was to give a presentation at U of T and spent most of his free time preparing for that, coupled with two in-school assessments. Michael, on the other hand, was bogged down with school assessments and assignments that he decided to prioritize as well. The team is disappointed in their work as of late, but now ready to focus up and recover with flair. In fact, from working ahead in the past several scrums, the foundation to complete these past user stories (none of which were finished) is already there, yet execution is necessary.
+In retrospect and in an effort to be as objective as possible, this past Scrum was the least efficient and most unsuccessful amongst both Sprints. Krishna was faced with a long-lasting commitment in which he was to give a presentation at U of T and spent most of his free time preparing for that, coupled with two in-school assessments. Michael, on the other hand, was bogged down with school assessments and assignments that he decided to prioritize as well. The team is disappointed in their work as of late, but now ready to focus up and recover with flair. In fact, from working ahead in the past several scrums, the foundation to complete these past user stories (none of which were finished) is already there, yet execution is necessary.
 
 **Objectives:**
 
