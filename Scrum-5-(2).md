@@ -7,14 +7,17 @@ With a long weekend to complete several user stories, it was quintessential to m
 
 **Objectives:**
 
-We aim to complete five essential User Stories by next scrum (4 old ones + 1 new one).
+We aim to complete four essential User Stories by next scrum (2 old ones + 2 new ones).
 
 1. User Story #1: Followers and Following capability, so that the user can filter their feed to just posts of their interest and accumulate a following.
 
 2. User Story #2: Likes and dislikes from followers, so that the user has the freedom to express their opinion and the person who posts can further understand exactly what content their following enjoys.
 
-3.
+3. User Story #4: A clean Login page, so that user is immediately attracted to the platform from the get-go of their experience.
+
+4. User Story #5: The ability for a user to delete their past tweets, so that the user does not have to worry about what they have posted in the past.
 
 **Blocking Issues**
 
-Considering its impact on this scrum especially, once again the most pervasive blocking issue is lack of time for the KM Software Team. The team has discussed this issue in excess and committed to ensuring a prioritization to their service, HIVE, and completing all user stories from now on in a timely manner. With a long weekend ahead, the team looks to rebound and stay ahead of their schedule. Krishna will also begin working on a constantly updated presentation for the R&R.
+As of recent there were no pervasive blocking issues which plagued the KM Software Team's ability to work. However, exams are now starting up and therefore limiting the amount of time each team member can devote to the app. In addition, Firebase is now restricting the team by saying it will delete the database used for HIVE, as they are closing in on the maximum space available. The team will ensure this is not an issue moving forward.
+
