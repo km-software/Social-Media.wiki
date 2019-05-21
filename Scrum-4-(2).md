@@ -8,7 +8,7 @@ In retrospect and in effort to be as objective as possible, this past Scrum was 
 
 **Objectives:**
 
-We aim to complete four essential User Stories by next scrum (3 old ones + 1 new one).
+We aim to complete five essential User Stories by next scrum (4 old ones + 1 new one).
 
 1. User Story #1: Followers and Following capability, so that the user can filter their feed to just posts of their interest and accumulate a following.
 
