@@ -4,7 +4,7 @@
 
 **Reflection:**
 
-With 6 days given to complete a total of 4 user stories due to various external factors, it is objectively fair to say the KM Software Team was not as efficient as possible with their time. Three of these user stories were brand new, and one was carried over from the previous scrum. During the in-class meeting, the team was quick to finish user story #18, adding a chatbot to the website, and from then on lacked discipline. Similarly to the occurrences of the first sprint, weekend time was not used effectively and only user story #14 was further completed. Nevertheless, the team tried to complete the likes and dislikes feature, though were unsuccessful. Moving forward, the team hopes to rebound strong and complete the two user stories rolled over, as well as a new one before Scrum 4.
+With 6 days given to complete a total of 4 user stories due to various external factors, it is objectively fair to say the KM Software Team was not as efficient as possible with their time. Three of these user stories were brand new, and one was carried over from a previous scrum. During the in-class meeting, the team was quick to finish user story #18, adding a chatbot to the website, and from then on lacked discipline. Similarly to the occurrences of the first sprint, weekend time was not used effectively and only user story #14 was further completed. Nevertheless, the team tried to complete the likes and dislikes feature, though were unsuccessful. Moving forward, the team hopes to rebound strong and complete the two user stories rolled over, as well as a new one before Scrum 4.
 
 **Objectives:**
 
