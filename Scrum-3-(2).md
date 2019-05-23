@@ -19,3 +19,5 @@ We aim to complete three essential User Stories by next scrum (2 from scrums bef
 **Blocking Issues:**
 
 The KM Software team has no new blocking issues. As prevalent throughout this development process, both Krishna and Michael are pressed for time and therefore have to work in tight time frames in order to complete user stories. For the most part, they have been able to finish their work on time and ahead of schedule. Unfortunately, as of late there have been two scrums (2 & 3) where one out of three user stories were not completed due to lack of time and lack of knowledge of how to implement them. Being progressive minds, Krishna and Michael have discussed this in detail and are working hard to understand how to implement them before actually doing so, ensuring that they attain necessary knowledge. The goal for Scrum 4 is to now complete these, as well as another user story.
+
+![57719553-ff579500-764d-11e9-8e21-01c895189015](https://user-images.githubusercontent.com/43788606/58293608-3c313380-7d94-11e9-95a0-1642cb409dc5.jpg)
