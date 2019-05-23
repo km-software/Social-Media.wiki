@@ -8,7 +8,7 @@ With a long weekend to complete several user stories, it was quintessential to m
 
 **Objectives:**
 
-We aim to complete four essential User Stories by next scrum (2 old ones + 2 new ones).
+We aim to complete five essential User Stories by next scrum (2 old ones + 3 new ones).
 
 1. User Story #1: Followers and Following capability, so that the user can filter their feed to just posts of their interest and accumulate a following.
 
@@ -17,6 +17,8 @@ We aim to complete four essential User Stories by next scrum (2 old ones + 2 new
 3. User Story #4: A clean Login page, so that user is immediately attracted to the platform from the get-go of their experience.
 
 4. User Story #5: The ability for a user to delete their past tweets, so that the user does not have to worry about what they have posted in the past.
+
+5. User Story #10: Further added css/divs/columns, so that the user experience is enhanced and the platform looks better.
 
 **Blocking Issues**
 
