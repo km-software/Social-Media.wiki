@@ -16,9 +16,9 @@ We aim to complete five essential User Stories by next scrum (4 old ones + 1 new
 
 3. User Story #3: An Ability to post videos, so that their is an opportunity for the user to post more than just regular photos and tweets.
 
-4. User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
+4. User Story #14: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
 
-5. User Story #11: The Ability to interact with other user’s profile (ie. Ability to click on other people’s profile), so that the user interaction is more aligned to the most prevalent social media platforms.
+5. User Story #8: The Ability to interact with other user’s profile (ie. Ability to click on other people’s profile), so that the user interaction is more aligned to the most prevalent social media platforms.
 
 **Blocking Issues**
 
