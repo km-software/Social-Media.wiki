@@ -4,7 +4,7 @@
 
 **Reflection:**
 
-With a long weekend to complete several user stories, it was quintessential to make effective use of time. Upon reflection, both Krishna and Michael are happy with their progress in Scrum 4. Three out of the five challenging user stories were completed flawlessly: the ability to post videos, the unique ability to interact with other user's profiles and a systematic organization of tweets. Regarding that final user story completed, it proved to be an issue harder than expected to organize them chronologically, so the team decided to structurally organize tweets by each user. Unfortunately, the other two user stories were not fully completed, but steady progress has been made on each. As for User Story #1, Followers and Following CSS has been implemented but the Javascript aspect of the code still needs to be worked on. Similarly, Likes and Dislikes are in a parallel state, but are slightly closer to being added.
+With a long weekend to complete several user stories, it was quintessential to make effective use of time. Upon reflection, both Krishna and Michael are happy with their progress in Scrum 4. Two out of the four challenging user stories were completed flawlessly: the ability to post videos, and the unique ability to interact with other user's profiles. Unfortunately, the other two user stories were not fully completed, but steady progress has been made on each. As for User Story #1, Followers and Following CSS has been implemented but the Javascript aspect of the code still needs to be worked on. Similarly, Likes and Dislikes are in a parallel state, but are slightly closer to being added.
 
 **Objectives:**
 
