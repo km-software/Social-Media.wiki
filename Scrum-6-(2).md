@@ -26,3 +26,5 @@ We aim to complete six essential User Stories by next scrum (3 old ones + 3 new 
 **Blocking Issues**
 
 There is one blocking issue amongst a myriad of past ones that has now come into play. This is that the Firebase database has to be deleted and the new Var Config is not working within our code. Thus, the team is unable to confirm if their user story additions were successful. The team is now working hard to fix this issue. Moreover, the team is still pressed for time with exams around the corner, and Michael was not in class for Scrum 6 due to CISAA Tennis.
+
+![IMG_1385](https://user-images.githubusercontent.com/43788606/58269771-39175280-7d56-11e9-92ce-99a9c02a4545.jpg)
