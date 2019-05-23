@@ -22,6 +22,6 @@ We aim to complete five essential User Stories by next scrum (2 old ones + 3 new
 
 **Blocking Issues**
 
-As of recent there were no pervasive blocking issues which plagued the KM Software Team's ability to work. However, exams are now starting up and therefore limiting the amount of time each team member can devote to the app. In addition, Firebase is now restricting the team by saying it will delete the database used for HIVE, as they are closing in on the maximum space available. The team will ensure this is not an issue moving forward.
+As of recent there were no pervasive blocking issues which plagued the KM Software Team's ability to work. However, exams are now starting up and therefore limiting the amount of time each team member can devote to the app. In addition, Firebase is now restricting the team by saying it will delete the database used for HIVE, as they are closing in on the maximum space available. The team hopes to mitigate this issue moving forward.
 
 ![IMG_1373](https://user-images.githubusercontent.com/43788606/58125230-1e21d280-7bde-11e9-8f68-0c6a3beb29c4.jpg)
