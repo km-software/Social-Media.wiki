@@ -18,7 +18,7 @@ We aim to complete five essential User Stories by next scrum (2 old ones + 3 new
 
 4. User Story #5: The ability for a user to delete their past tweets, so that the user does not have to worry about what they have posted in the past.
 
-5. User Story #10: Further added css/divs/columns, so that the user experience is enhanced and the platform looks better.
+5. User Story #9: Further added css/divs/columns, so that the user experience is enhanced and the platform looks better.
 
 **Blocking Issues**
 
