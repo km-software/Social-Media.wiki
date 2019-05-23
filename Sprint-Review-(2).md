@@ -8,15 +8,14 @@ During the second of two total sprints, the KM Software Team achieved holistic s
 
 As the product owners and potential investors, we want:
 
-**User Story #1: Followers and Following capability, so that the user can filter their feed to just posts of their interest and accumulate a following.**
+User Story #1: Followers and Following capability, so that the user can filter their feed to just posts of their interest and accumulate a following.
 
-**User Story #2: Likes and dislikes from followers, so that the user has the freedom to express their opinion and the person who posts can further understand exactly what content their following enjoys.**
-
+User Story #2: Likes and dislikes from followers, so that the user has the freedom to express their opinion and the person who posts can further understand exactly what content their following enjoys.
 User Story #3: An Ability to post videos, so that their is an opportunity for the user to post more than just regular photos and tweets.
 
-**User Story #4: A clean Login page, so that user is immediately attracted to the platform from the get-go of their experience.**
+User Story #4: A clean Login page, so that user is immediately attracted to the platform from the get-go of their experience.
 
-**User Story #5: The ability for a user to delete their past tweets, so that the user does not have to worry about what they have posted in the past.**
+User Story #5: The ability for a user to delete their past tweets, so that the user does not have to worry about what they have posted in the past.
 
 User Story #6: More than just Google authentication (Github, phone, email...) for signing up, so that those who do not have a google account are also to sign up. (NO LONGER NEEDED)
 
