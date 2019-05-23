@@ -18,6 +18,11 @@ We aim to complete four essential User Stories by next scrum (2 old ones + 2 new
 
 4. User Story #5: The ability for a user to delete their past tweets, so that the user does not have to worry about what they have posted in the past.
 
+5. **User Story #8: A Video call option, so that their is a form of crowd sourcing and each bee can freely use the platform as a means to truly connect with anyone around the world. An element of this, there should be private call rooms with unique codes that can be distributed through URL's.**
+
+6. **User Story #9: A snap-map type feature, so that each user can see where their followers/following are and potentially engage with them in real life. There has to be an option to hide your location as well, for privacy purposes.**
+
+
 **Blocking Issues**
 
 As of recent there were no pervasive blocking issues which plagued the KM Software Team's ability to work. However, exams are now starting up and therefore limiting the amount of time each team member can devote to the app. In addition, Firebase is now restricting the team by saying it will delete the database used for HIVE, as they are closing in on the maximum space available. The team will ensure this is not an issue moving forward.
