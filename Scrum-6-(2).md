@@ -1,6 +1,6 @@
 **Welcome to the KM Software wiki!**
 
-**Sprint 2 Scrum 5:**
+**Sprint 2 Scrum 6:**
 
 **Reflection:**
 
