@@ -20,7 +20,7 @@ User Story #3: An Ability to post videos, so that their is an opportunity for th
 
 User Story #6: More than just Google authentication (Github, phone, email...) for signing up, so that those who do not have a google account are also to sign up. (NO LONGER NEEDED)
 
-**User Story #7: An availability of direct messaging, so that the user can directly and privately chat with people of their choice.**
+User Story #7: An availability of direct messaging, so that the user can directly and privately chat with people of their choice. (NOT VIABLE GIVEN TIME)
 
 **User Story #8: A Video call option, so that their is a form of crowd sourcing and each bee can freely use the platform as a means to truly connect with anyone around the world. An element of this, there should be private call rooms with unique codes that can be distributed through URL's.**
 
