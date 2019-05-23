@@ -4,11 +4,11 @@
 
 **Reflection:**
 
-In retrospect and in an effort to be as objective as possible, this past Scrum was the least efficient and most unsuccessful amongst both Sprints. Krishna was faced with a long-lasting commitment in which he was to give a presentation at U of T and spent most of his free time preparing for that, coupled with two in-school assessments. Michael, on the other hand, was bogged down with school assessments and assignments that he decided to prioritize as well. The team is disappointed in their work as of late, but are now ready to focus up and recover with flair. In fact, from working ahead in the past several scrums, the foundation to complete these past user stories (none of which were finished) is already there, yet execution is necessary.
+In retrospect and in an effort to be as objective as possible, this past Scrum was arguably the least fruitful out of both Sprints, with only one user story completed. Krishna was faced with a long-lasting commitment in which he was to give a presentation at U of T and spent most of his free time preparing for that, coupled with two in-school assessments. Michael, on the other hand, was bogged down with school assessments and assignments that he decided to prioritize as well. The team is disappointed in their work as of late, but are now ready to focus up and recover with flair. In fact, from working ahead in the past several scrums, the foundation to complete these past user stories is already there, yet execution is necessary. Only User Story #14 (organization of tweets) was completed during Scrum 3, and decided to creatively organize tweets chronologically by user, rather than grouping all users together.
 
 **Objectives:**
 
-We aim to complete five essential User Stories by next scrum (4 old ones + 1 new one).
+We aim to complete five essential User Stories by next scrum (3 old ones + 1 new one).
 
 1. User Story #1: Followers and Following capability, so that the user can filter their feed to just posts of their interest and accumulate a following.
 
@@ -16,9 +16,7 @@ We aim to complete five essential User Stories by next scrum (4 old ones + 1 new
 
 3. User Story #3: An Ability to post videos, so that their is an opportunity for the user to post more than just regular photos and tweets.
 
-4. User Story #14: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
-
-5. User Story #10: The Ability to interact with other user’s profile (ie. Ability to click on other people’s profile), so that the user interaction is more aligned to the most prevalent social media platforms.
+4. User Story #10: The Ability to interact with other user’s profile (ie. Ability to click on other people’s profile), so that the user interaction is more aligned to the most prevalent social media platforms.
 
 **Blocking Issues**
 
