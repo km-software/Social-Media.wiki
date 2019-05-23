@@ -14,7 +14,7 @@ We aim to complete three essential User Stories by next scrum (2 from scrums bef
 
 2. User Story #3: An Ability to post videos, so that their is an opportunity for the user to post more than just regular photos and tweets.
 
-3. User Story #17: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
+3. User Story #14: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
 
 **Blocking Issues**
 
