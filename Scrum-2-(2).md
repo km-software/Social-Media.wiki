@@ -12,11 +12,11 @@ We aim to complete three essential User Stories by next scrum.
 
 1. User Story #2: Likes and dislikes from followers, so that the user has the freedom to express their opinion and the person who posts can further understand exactly what content their following enjoys.
 
-2. User Story #14: The option to change your profile picture, so that the user has the freedom to display whatever photo they want of themselves at the time, rather than the profile picture of your email.
+2. User Story #11: The option to change your profile picture, so that the user has the freedom to display whatever photo they want of themselves at the time, rather than the profile picture of your email.
 
-3. User Story #18: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
+3. User Story #15: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
 
-In addition, we hope to finalize User Story #17 by making the tweets chronologically organized.
+In addition, we hope to finalize User Story #14 by making the tweets chronologically organized.
 
 **Blocking Issues**
 
