@@ -22,6 +22,7 @@ We aim to complete six essential User Stories by next scrum (3 old ones + 3 new 
 
 6. **User Story #9: A snap-map type feature, so that each user can see where their followers/following are and potentially engage with them in real life. There has to be an option to hide your location as well, for privacy purposes.**
 
+To update, User Story #6 which involves Private/Direct Messaging has been ruled out for possible completion due to the lack of time before the Sprint Review/Retrospective.
 
 **Blocking Issues**
 
