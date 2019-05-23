@@ -18,7 +18,7 @@ We aim to complete five essential User Stories by next scrum (4 old ones + 1 new
 
 4. User Story #14: An improved timestamp and organization of tweets chronologically (ie. 5 minutes ago), so that there is concision and the tweets are more organized and easier to read for the user.
 
-5. User Story #8: The Ability to interact with other user’s profile (ie. Ability to click on other people’s profile), so that the user interaction is more aligned to the most prevalent social media platforms.
+5. User Story #10: The Ability to interact with other user’s profile (ie. Ability to click on other people’s profile), so that the user interaction is more aligned to the most prevalent social media platforms.
 
 **Blocking Issues**
 
