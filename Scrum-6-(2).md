@@ -4,17 +4,17 @@
 
 **Reflection:**
 
-With a long weekend to complete several user stories, it was quintessential to make effective use of time. Upon reflection, both Krishna and Michael are happy with their progress in Scrum 4. Three out of the five challenging user stories were completed flawlessly: the ability to post videos, the unique ability to interact with other user's profiles and a systematic organization of tweets. Regarding that final user story completed, it proved to be an issue harder than expected to organize them chronologically, so the team decided to structurally organize tweets by each user. Unfortunately, the other two user stories were not fully completed, but steady progress has been made on each. As for User Story #1, Followers and Following CSS has been implemented but the Javascript aspect of the code still needs to be worked on. Similarly, Likes and Dislikes are in a parallel state, but are slightly closer to being added.
+Since last scrum, the KM Software team made steady progress towards completing their user stories and concluding Sprint 2 as expected. User Story #10 was completed swiftly, however one major blocking issue prevented the team from testing their new code and finishing up User Stories #1 and #2 which have continuously proved to be harder than anticipated to implement. This was that the data limit in Firebase was exceeded and therefore a new database had to be created. In addition, the function firebase.auth no longer is working and therefore it is impossible to see in real time if the team had successfully fixed bugs and finished user stories. With one more Scrum the team plans to work as hard as possible to complete a total of six more user stories (3 old and 3 new). 
 
 **Objectives:**
 
-We aim to complete four essential User Stories by next scrum (2 old ones + 2 new ones).
+We aim to complete six essential User Stories by next scrum (3 old ones + 3 new ones). The three in bold (new ones) are user stories that should only be completed if there is enough time. It is not too big of a deal if they're not as HIVE will already be feature-rich.
 
 1. User Story #1: Followers and Following capability, so that the user can filter their feed to just posts of their interest and accumulate a following.
 
 2. User Story #2: Likes and dislikes from followers, so that the user has the freedom to express their opinion and the person who posts can further understand exactly what content their following enjoys.
 
-3. User Story #4: A clean Login page, so that user is immediately attracted to the platform from the get-go of their experience.
+3. **User Story #4: A clean Login page, so that user is immediately attracted to the platform from the get-go of their experience.**
 
 4. User Story #5: The ability for a user to delete their past tweets, so that the user does not have to worry about what they have posted in the past.
 
@@ -25,4 +25,4 @@ We aim to complete four essential User Stories by next scrum (2 old ones + 2 new
 
 **Blocking Issues**
 
-As of recent there were no pervasive blocking issues which plagued the KM Software Team's ability to work. However, exams are now starting up and therefore limiting the amount of time each team member can devote to the app. In addition, Firebase is now restricting the team by saying it will delete the database used for HIVE, as they are closing in on the maximum space available. The team will ensure this is not an issue moving forward.
+There is one blocking issue amongst a myriad of past ones that has now come into play. This is that the Firebase database has to be deleted and the new Var Config is not working within our code. Thus, the team is unable to confirm if their user story additions were successful. The team is now working hard to fix this issue. Moreover, the team is still pressed for time with exams around the corner, and Michael was not in class for Scrum 6 due to CISAA Tennis.
