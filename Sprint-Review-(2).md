@@ -43,4 +43,4 @@ User Story #17: An improved timestamp and organization of tweets chronologically
 
 User Story #18: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
 
-After iterating several times and assessing the necessity of specific user stories throughout the Sprint, 3 user stories (6, 12, 13) were omitted as the KM Software Team did not believe they would not truly enhance HIVE.
+After iterating several times and assessing the necessity of specific user stories throughout the Sprint, 3 user stories (6, 7, 12, 13) were omitted as the KM Software Team did not believe they would not truly enhance HIVE.
