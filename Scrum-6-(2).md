@@ -4,7 +4,7 @@
 
 **Reflection:**
 
-Since last scrum, the KM Software team made steady progress towards completing their user stories and concluding Sprint 2 as expected. User Story #10 was completed swiftly, however one major blocking issue prevented the team from testing their new code and finishing up User Stories #1 and #2 which have continuously proved to be harder than anticipated to implement. This was that the data limit in Firebase was exceeded and therefore a new database had to be created. In addition, the function firebase.auth no longer is working and therefore it is impossible to see in real time if the team had successfully fixed bugs and finished user stories. With one more Scrum the team plans to work as hard as possible to complete a total of six more user stories (3 old and 3 new). 
+Since last scrum, the KM Software team made steady progress towards completing their user stories and concluding Sprint 2 as expected. User Story #9 was completed swiftly, however one major blocking issue prevented the team from testing their new code and finishing up User Stories #1 and #2 which have continuously proved to be harder than anticipated to implement. This was that the data limit in Firebase was exceeded and therefore a new database had to be created. In addition, the function firebase.auth no longer is working and therefore it is impossible to see in real time if the team had successfully fixed bugs and finished user stories. With one more Scrum the team plans to work as hard as possible to complete a total of six more user stories (3 old and 3 new). 
 
 **Objectives:**
 
