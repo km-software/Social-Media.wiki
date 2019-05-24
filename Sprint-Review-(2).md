@@ -14,15 +14,15 @@ User Story #2: Likes and dislikes from followers, so that the user has the freed
 
 User Story #3: An Ability to post videos, so that their is an opportunity for the user to post more than just regular photos and tweets.
 
-User Story #4: A clean Login page, so that user is immediately attracted to the platform from the get-go of their experience.
+**User Story #4: A clean Login page, so that user is immediately attracted to the platform from the get-go of their experience.**
 
 User Story #5: The ability for a user to delete their past tweets, so that the user does not have to worry about what they have posted in the past.
 
-User Story #6: An availability of direct messaging, so that the user can directly and privately chat with people of their choice.
+**User Story #6: An availability of direct messaging, so that the user can directly and privately chat with people of their choice.**
 
-User Story #7: A Video call option, so that their is a form of crowd sourcing and each bee can freely use the platform as a means to truly connect with anyone around the world. An element of this, there should be private call rooms with unique codes that can be distributed through URL's.
+**User Story #7: A Video call option, so that their is a form of crowd sourcing and each bee can freely use the platform as a means to truly connect with anyone around the world. An element of this, there should be private call rooms with unique codes that can be distributed through URL's.**
 
-User Story #8: A snap-map type feature, so that each user can see where their followers/following are and potentially engage with them in real life. There has to be an option to hide your location as well, for privacy purposes.
+**User Story #8: A snap-map type feature, so that each user can see where their followers/following are and potentially engage with them in real life. There has to be an option to hide your location as well, for privacy purposes.**
 
 User Story #9: Further added css/divs/columns, so that the user experience is enhanced and the platform looks better.
 
@@ -38,4 +38,4 @@ User Story #14: An improved timestamp and organization of tweets chronologically
 
 User Story #15: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
 
-After iterating several times and assessing the necessity of specific user stories throughout the Sprint, 4 user stories (4, 6, 7, 8) were omitted as the KM Software Team did not believe they would be able to implement them in the given time frame.
+After iterating several times and assessing the necessity of specific user stories throughout the Sprint, 4 user stories (4, 6, 7, 8 - all in bold) were omitted as the KM Software Team did not believe they would be able to implement them in the given time frame.
