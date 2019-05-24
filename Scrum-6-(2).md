@@ -29,3 +29,7 @@ To update, User Story #6 which involves Private/Direct Messaging has been ruled 
 There is one blocking issue amongst a myriad of past ones that has now come into play. This is that the Firebase database has to be deleted and the new Var Config is not working within our code. Thus, the team is unable to confirm if their user story additions were successful. The team is now working hard to fix this issue. Moreover, the team is still pressed for time with exams around the corner, and Michael was not in class for Scrum 6 due to CISAA Tennis.
 
 ![IMG_1385](https://user-images.githubusercontent.com/43788606/58269771-39175280-7d56-11e9-92ce-99a9c02a4545.jpg)
+
+**Scrum 6 Reflection:**
+
+Scrum 6 was a perfect scrum in relation to cohesiveness as a team and efficient use of time and resources. Firstly, the team quickly solved their major blocking issue with the Firebase database by talking to others who faced similar issues, as well as the experienced Mr. Hoel. Next, the team was able to finish up core user stories including #1 (likes and dislikes), #2 (followers and following) and #5 (delete past tweets). In addition, the team worked hard to implement and finish up other user stories (#4, 6, 9), but were unable as they ran out of time. 
