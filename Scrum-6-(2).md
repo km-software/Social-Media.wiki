@@ -8,7 +8,7 @@ Since last scrum, the KM Software team made steady progress towards completing t
 
 **Objectives:**
 
-We aim to complete as many of the seven remaining User Stories by next scrum (3 old ones + 4 new ones). The four in bold (new ones) are user stories that should only be completed if there is enough time. It is not too big of a deal if they're not as HIVE will already be feature-rich.
+We aim to complete as many of the seven remaining User Stories by next scrum (4 old ones + 3 new ones). The four in bold (new ones) are user stories that should only be completed if there is enough time. It is not too big of a deal if they're not as HIVE will already be feature-rich.
 
 1. User Story #1: Followers and Following capability, so that the user can filter their feed to just posts of their interest and accumulate a following.
 
