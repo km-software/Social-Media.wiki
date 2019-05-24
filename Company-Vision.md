@@ -4,6 +4,6 @@ Using inspiration from past innovators, the KM Software Team ensures "to fall in
 
 Finally, without any question, the team believes that "young people are better able to solve young people problems," and therefore that they are the best suited team to do so.
 
-**"That which is not good for the bee-hive cannot be good for the bees."**
+# **"That which is not good for the bee-hive cannot be good for the bees."**
 
-**Marcus Aurelius**
+# ** - Marcus Aurelius**
