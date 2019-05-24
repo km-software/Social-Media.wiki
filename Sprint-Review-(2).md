@@ -2,7 +2,7 @@
 
 **Sprint Review 2:**
 
-During the second of two total sprints, the KM Software Team achieved holistic success. They were able to complete a plethora of unique user stories , allowing for various features and marketing strategies to be implemented in their social media. Here is the [link](https://km-software.github.io/Social-Media/index.html#) to the minimum viable product of our service. There is still a long way to go, specifically in some of the more complicated features to be added, as well as CSS. Throughout, Javascript, CSS, and HTML was used to create our platform.
+During the second of two total sprints, the KM Software Team achieved tremendous success on all fronts. They were able to work cohesively and collaboratively to complete a plethora of unique user stories , allowing for several additional features to enhance social media. Here is the [link](https://km-software.github.io/Social-Media/index.html#) to the current/final product of our service. With extra time it goes without saying that other features may have been implemented including private messaging and map feature (both of which they worked on), however the team is thrilled with the many user stories they were able to add to their feature platform HIVE. More importantly, the new features are appreciated by past users and have attracted many more users to the platform. 
 
 # **Updated Sprint Backlog**
 
@@ -38,4 +38,4 @@ User Story #14: An improved timestamp and organization of tweets chronologically
 
 User Story #15: The addition of a chatbot, so that the user can directly communicate with the creators to voice their questions and concerns. This allows for fluid communication and feedback for HIVE to then be developed.
 
-After iterating several times and assessing the necessity of specific user stories throughout the Sprint, 3 user stories (6, 7, 8) were omitted as the KM Software Team did not believe they would be able to implement them in the given time frame.
+After iterating several times and assessing the necessity of specific user stories throughout the Sprint, 3 user stories (4, 6, 7, 8) were omitted as the KM Software Team did not believe they would be able to implement them in the given time frame.
