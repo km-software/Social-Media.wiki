@@ -4,11 +4,11 @@
 
 **Reflection:**
 
-Since last scrum, the KM Software team made steady progress towards completing their user stories and concluding Sprint 2 as expected. User Story #9 was completed swiftly, however one major blocking issue prevented the team from testing their new code and finishing up User Stories #1 and #2 which have continuously proved to be harder than anticipated to implement. This was that the data limit in Firebase was exceeded and therefore a new database had to be created. In addition, the function firebase.auth no longer is working and therefore it is impossible to see in real time if the team had successfully fixed bugs and finished user stories. With one more Scrum the team plans to work as hard as possible to complete a total of six more user stories (3 old and 3 new). 
+Since last scrum, the KM Software team made steady progress towards completing their user stories and concluding Sprint 2 as expected. User Story #9 was completed swiftly, however one major blocking issue prevented the team from testing their new code and finishing up User Stories #1 and #2 which have continuously proved to be harder than anticipated to implement. This was that the data limit in Firebase was exceeded and therefore a new database had to be created. In addition, the function firebase.auth no longer is working and therefore it is impossible to see in real time if the team had successfully fixed bugs and finished user stories. With one more Scrum the team plans to work as hard as possible to complete a total of seven more user stories (3 old and 4 new). 
 
 **Objectives:**
 
-We aim to complete six essential User Stories by next scrum (3 old ones + 3 new ones). The three in bold (new ones) are user stories that should only be completed if there is enough time. It is not too big of a deal if they're not as HIVE will already be feature-rich.
+We aim to complete as many of the seven remaining User Stories by next scrum (3 old ones + 4 new ones). The four in bold (new ones) are user stories that should only be completed if there is enough time. It is not too big of a deal if they're not as HIVE will already be feature-rich.
 
 1. User Story #1: Followers and Following capability, so that the user can filter their feed to just posts of their interest and accumulate a following.
 
@@ -22,7 +22,7 @@ We aim to complete six essential User Stories by next scrum (3 old ones + 3 new 
 
 6. **User Story #9: A snap-map type feature, so that each user can see where their followers/following are and potentially engage with them in real life. There has to be an option to hide your location as well, for privacy purposes.**
 
-To update, User Story #6 which involves Private/Direct Messaging has been ruled out for possible completion due to the lack of time before the Sprint Review/Retrospective.
+7. **User Story #6: An availability of direct messaging, so that the user can directly and privately chat with people of their choice.** - This seems most unlikely to complete
 
 **Blocking Issues**
 
