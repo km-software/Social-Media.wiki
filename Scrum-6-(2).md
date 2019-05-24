@@ -18,9 +18,9 @@ We aim to complete as many of the seven remaining User Stories by next scrum (3 
 
 4. User Story #5: The ability for a user to delete their past tweets, so that the user does not have to worry about what they have posted in the past.
 
-5. **User Story #8: A Video call option, so that their is a form of crowd sourcing and each bee can freely use the platform as a means to truly connect with anyone around the world. An element of this, there should be private call rooms with unique codes that can be distributed through URL's.**
+5. **User Story #7: A Video call option, so that their is a form of crowd sourcing and each bee can freely use the platform as a means to truly connect with anyone around the world. An element of this, there should be private call rooms with unique codes that can be distributed through URL's.**
 
-6. **User Story #9: A snap-map type feature, so that each user can see where their followers/following are and potentially engage with them in real life. There has to be an option to hide your location as well, for privacy purposes.**
+6. **User Story #8: A snap-map type feature, so that each user can see where their followers/following are and potentially engage with them in real life. There has to be an option to hide your location as well, for privacy purposes.**
 
 7. **User Story #6: An availability of direct messaging, so that the user can directly and privately chat with people of their choice.** - This seems most unlikely to complete
 
@@ -32,4 +32,4 @@ There is one blocking issue amongst a myriad of past ones that has now come into
 
 **Scrum 6 Reflection:**
 
-Scrum 6 was a perfect scrum in relation to cohesiveness as a team and efficient use of time and resources. Firstly, the team quickly solved their major blocking issue with the Firebase database by talking to others who faced similar issues, as well as the experienced Mr. Hoel. Next, the team was able to finish up core user stories including #1 (likes and dislikes), #2 (followers and following) and #5 (delete past tweets). In addition, the team worked hard to implement and finish up other user stories (#4, 6, 8, 9), but were unable as they ran out of time. 
+Scrum 6 was a perfect scrum in relation to cohesiveness as a team and efficient use of time and resources. Firstly, the team quickly solved their major blocking issue with the Firebase database by talking to others who faced similar issues, as well as the experienced Mr. Hoel. Next, the team was able to finish up core user stories including #1 (likes and dislikes), #2 (followers and following) and #5 (delete past tweets). In addition, the team worked hard to implement and finish up other user stories (#4, 6, 7, 8), but were unable as they ran out of time. 
