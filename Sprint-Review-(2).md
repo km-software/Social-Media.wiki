@@ -41,3 +41,5 @@ User Story #15: The addition of a chatbot, so that the user can directly communi
 After iterating several times and assessing the necessity of specific user stories throughout the Sprint, 4 user stories (4, 6, 7, 8 - all in bold) were omitted as the KM Software Team did not believe they would be able to implement them in the given time frame.
 
 # Actual Burndown Chart
+
+![Screen Shot 2019-05-23 at 8 47 11 PM](https://user-images.githubusercontent.com/43788606/58295214-0d1ec000-7d9c-11e9-8064-b16d4ef36061.png)
