@@ -1,4 +1,4 @@
-HIVE is a specialized social media platform created by KM Software which strives to "give Bees from all around the  world, an innovative and interactive HIVE to connect." 
+![Screen Shot 2019-05-23 at 11 58 13 AM](https://user-images.githubusercontent.com/43788606/58267668-18e59480-7d52-11e9-9fc0-17dd4ebc383a.png)
 
 Using inspiration from past innovators, the KM Software Team ensures "to fall in love with the problem, not the solution," so they are not blinded from creating the best product/service possible. 
 
