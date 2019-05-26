@@ -1,1 +1,5 @@
-s
+**Welcome to the KM Software wiki!**
+
+**Sprint Retrospective 2:**
+
+Upon retrospect, the second and final Sprint was successful in many ways, but also a learning opportunities due to a few challenges internally and externally. In truth, Sprint 2 had many goods: Communication was constantly fluid, criticism was constructive, cohesiveness was great and collaboration was never-ending. These allowed for the KM Software team to successfully carry out their goal and create the ideal HIVE for bees that is yet to exist. Nevertheless, there were somethings to tweak moving forward: weekend work was inconsistent at best, and integration of each others' roles was not always happening. Lastly, as for what should be jettisoned: the team really needs to commit to less. There were 3 Scrums where at least one team-member was away, and as for schedules outside of school, there was hardly a free evening to work at the same time. In conclusion, however, this whole sprint and project, has been really worthwhile as the team has had the opportunity to assimilate their skills learned throughout the year on HIVE and has endured several learning experiences which will benefit them moving forward.
