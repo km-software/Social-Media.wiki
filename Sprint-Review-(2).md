@@ -43,3 +43,5 @@ After iterating several times and assessing the necessity of specific user stori
 # Actual Burndown Chart
 
 ![Screen Shot 2019-05-23 at 8 47 11 PM](https://user-images.githubusercontent.com/43788606/58295214-0d1ec000-7d9c-11e9-8064-b16d4ef36061.png)
+
+A total of 11 out of 15 user stories were successfully completed and implemented.
