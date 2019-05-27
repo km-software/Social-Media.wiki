@@ -44,4 +44,4 @@ After iterating several times and assessing the necessity of specific user stori
 
 ![Screen Shot 2019-05-26 at 11 10 05 PM](https://user-images.githubusercontent.com/43788606/58393178-735d4a00-800b-11e9-8a5b-a8e8d2e21630.png)
 
-A total of 11 out of 15 user stories were successfully completed and implemented.
+A total of 12 out of 15 user stories were successfully completed and implemented.
