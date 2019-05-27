@@ -25,7 +25,7 @@ User Story #6: An availability of direct messaging, so that the user can directl
 
 User Story #7: A Video call option, so that their is a form of crowd sourcing and each bee can freely use the platform as a means to truly connect with anyone around the world. An element of this, there should be private call rooms with unique codes that can be distributed through URL's.
 
-User Story #8: A snap-map type feature, so that each user can see where their followers/following are and potentially engage with them in real life. There has to be an option to hide your location as well, for privacy purposes.
+User Story #8: A snap-map type feature, so that each user can see where their fellow Bee's are and potentially engage with them in real life. Each user should enable the ability for their location to be shown on the map.
 
 User Story #9: Further added css/divs/columns, so that the user experience is enhanced and the platform looks better.
 
